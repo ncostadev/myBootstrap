@@ -18,9 +18,10 @@
         body {
             background-color: #fff;
             background-attachment: fixed;
+            background-image: url("img/desert-landscape-with-cacti-sandstorm.jpg");
             background-position: center;
             background-repeat: no-repeat;
-            background-size: auto;
+            background-size: cover;
         }
 
         #wrap header .logotipo {
@@ -82,14 +83,30 @@
         #wrap header .dropdown-menu {
             z-index: 10000;
         }
+
+        /* Links do rodapé variáveis do Bootstrap */
+        #wrap footer a {
+            font-size: 1.8rem;
+            color: var(--bs-light);
+        }
+
+        #wrap footer a:hover {
+            color: var(--bs-gray-300);
+        }
+
+        main>.container>.row>section,
+        main>.container>.row>aside {
+            display: flex;
+            flex-direction: column;
+        }
         
     </style>
     <title>MyBootstrap</title>
 </head>
 
-<body data-bs-theme="light">
+<body data-bs-theme="light" class="d-flex flex-column min-vh-100">
 
-    <div id="wrap">
+    <div id="wrap"  class="flex-grow-1 d-flex flex-column min-vh-100">
         <header class="bg-black-blueoil">
             <!-- Jumbotron -->
             <div class="container p-2 text-white d-flex flex-column flex-sm-row">
@@ -169,15 +186,15 @@
             </div>
         </nav>
 
-        <main>
-            <div class="container">
-                <div class="row">
+        <main class="flex-grow-1 d-flex">
+            <div class="container d-flex">
+                <div class="row flex-grow-1">
                     <section class="col-md-8 col-lg-9 bg-body-secondary">
                         <h2>Título</h2>
                         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum maxime maiores aut corrupti ad, aliquam dolor facere obcaecati ut rem eligendi, molestiae, reprehenderit nihil repudiandae vero molestias tempora deserunt sit!</p>
                     </section>
 
-                    <aside class="col-md-4 col-lg-3 bg-body-secondary">
+                    <aside class="col-md-4 col-lg-3 bg-secondary">
                         <h3>Veja também</h3>
                         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos, fuga, magni tenetur aut ipsa nobis quod voluptatibus eum et aperiam doloribus sit? Veritatis repellendus delectus, eum quis suscipit voluptatum? Facere.</p>
                     </aside>
@@ -185,8 +202,12 @@
             </div>
         </main>
 
-        <footer>
-            FOOTER
+        <footer class="bg-dark text-light">
+            <div class="container d-flex justify-content-between align-items-center ">
+                <a href="index.html"><i class="bi bi-house-fill"></i></a>
+                <div>&copy; 2026 Joca da Silva</div>
+                <a href="#top"><i class="bi bi-arrow-up-circle-fill"></i></a>
+            </div>
         </footer>
 
     </div>
