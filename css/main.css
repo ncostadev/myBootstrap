@@ -1,0 +1,92 @@
+/* Folhas de estilo do templete (tema das pastas) */
+
+/* Cores personalizadas */
+:root {
+    --text-black-blueoil: #fff;
+    --bg-black-blueoil: #004953;
+}
+
+body {
+    background-color: #fff;
+    background-attachment: fixed;
+    background-image: url("../img/desert-landscape-with-cacti-sandstorm.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#wrap header .logotipo {
+    height: 100px;
+    width: auto;
+}
+
+#wrap header small {
+    font-size: 73%;
+}
+
+.logged img,
+.unlogged img {
+    height: 2rem;
+    width: 2rem;
+}
+
+@media screen and (min-width: 576px) {
+
+    .logged img,
+    .unlogged img {
+        height: 4rem;
+        width: 4rem;
+    }
+}
+
+.logged .dropdown-toggle,
+.unlogged .dropdown-toggle {
+    color: var(--text-black-blueoil);
+    text-decoration: none;
+}
+
+.text-black-blueoil {
+    color: var(--text-black-blueoil);
+}
+
+.bg-black-blueoil {
+    background-color: var(--bg-black-blueoil);
+}
+
+.navbar-brand img {
+    height: 2rem;
+    width: auto;
+}
+
+.navbar-brand {
+    opacity: 0;
+    /* visibility: hidden; */
+    display: none;
+    transition: opacity .3s ease;
+}
+
+.navbar-brand.show {
+    opacity: 1;
+    /* visibility: visible; */
+    display: block;
+}
+
+#wrap header .dropdown-menu {
+    z-index: 10000;
+}
+
+/* Links do rodapé variáveis do Bootstrap */
+#wrap footer a {
+    font-size: 1.8rem;
+    color: var(--bs-light);
+}
+
+#wrap footer a:hover {
+    color: var(--bs-gray-300);
+}
+
+main>.container>.row>section,
+main>.container>.row>aside {
+    display: flex;
+    flex-direction: column;
+}

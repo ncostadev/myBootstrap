@@ -8,99 +8,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-    <style>
-        /* Cores personalizadas */
-        :root {
-            --text-black-blueoil: #fff;
-            --bg-black-blueoil: #004953;
-        }
-
-        body {
-            background-color: #fff;
-            background-attachment: fixed;
-            background-image: url("img/desert-landscape-with-cacti-sandstorm.jpg");
-            background-position: center;
-            background-repeat: no-repeat;
-            background-size: cover;
-        }
-
-        #wrap header .logotipo {
-            height: 100px;
-            width: auto;
-        }
-
-        #wrap header small {
-            font-size: 73%;
-        }
-
-        .logged img,
-        .unlogged img {
-            height: 2rem;
-            width: 2rem;
-        }
-
-        @media screen and (min-width: 576px) {
-
-            .logged img,
-            .unlogged img {
-                height: 4rem;
-                width: 4rem;
-            }
-        }
-
-        .logged .dropdown-toggle,
-        .unlogged .dropdown-toggle {
-            color: var(--text-black-blueoil);
-            text-decoration: none;
-        }
-
-        .text-black-blueoil {
-            color: var(--text-black-blueoil);
-        }
-
-        .bg-black-blueoil {
-            background-color: var(--bg-black-blueoil);
-        }
-
-        .navbar-brand img {
-            height: 2rem;
-            width: auto;
-        }
-
-        .navbar-brand {
-            opacity: 0;
-            /* visibility: hidden; */
-            display: none;
-            transition: opacity .3s ease;
-        }
-
-        .navbar-brand.show {
-            opacity: 1;
-            /* visibility: visible; */
-            display: block;
-        }
-
-        #wrap header .dropdown-menu {
-            z-index: 10000;
-        }
-
-        /* Links do rodapé variáveis do Bootstrap */
-        #wrap footer a {
-            font-size: 1.8rem;
-            color: var(--bs-light);
-        }
-
-        #wrap footer a:hover {
-            color: var(--bs-gray-300);
-        }
-
-        main>.container>.row>section,
-        main>.container>.row>aside {
-            display: flex;
-            flex-direction: column;
-        }
-        
-    </style>
+    <link rel="stylesheet" href="css/main.css">
     <title>MyBootstrap</title>
 </head>
 
@@ -124,13 +32,13 @@
                 <!-- Se não tem logado -->
                 <div class="unlogged dropdown d-flex align-items-center gap-2 justify-content-center p-2 ms-sm-auto">
                     <img class="rounded-circle" src="img/desert-landscape-with-cacti-sandstorm.jpg" alt="Logue-se!">
-                    <a href="javascript: void(0)" class="dropdown-toggle" data-bs-toggle="dropdown">
+                    <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown">
                         Logue-se!
                     </a>
                     <ul class="dropdown-menu">
                         <li><a class="dropdown-item" href="javascript: void(0)" data-bs-toggle="modal"
                                 data-bs-target="#myModal">Fazer login</a></li>
-                        <li><a class="dropdown-item" href="javascript: void(0)">Cadastre-se</a></li>
+                        <li><a class="dropdown-item" href="sigup.html">Cadastre-se</a></li>
                     </ul>
                 </div>
 
@@ -141,7 +49,8 @@
                         Joca da Silva
                     </a>
                     <ul class="dropdown-menu">
-                        <li><a class="dropdown-item" href="javascript: void(0)">Ver perfil</a></li>
+                        <li><a class="dropdown-item" href="profile.html">Ver perfil</a></li>
+
                         <li><a class="dropdown-item" href="javascript: void(0)">Sair / Logout</a></li>
                     </ul>
                 </div>
@@ -163,17 +72,17 @@
                             <a class="nav-link" href="index.html">Início</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#conteudo">Conteúdo</a>
+                            <a class="nav-link" href="content.html">Conteúdo</a>
                         </li>
                         <li class="nav-item dropdown">
                             <a class="nav-link dropdown-toggle" href="#" role="button"
                                 data-bs-toggle="dropdown">Sobre</a>
                             <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="sobre_o_site">Sobre o Site</a></li>
-                                <li><a class="dropdown-item" href="sobre_o_autor">Sobre o autor</a></li>
-                                <li><a class="dropdown-item" href="faca_contato">Faça Contato</a></li>
+                                <li><a class="dropdown-item" href="about_site.html">Sobre o Site</a></li>
+                                <li><a class="dropdown-item" href="about_author.html">Sobre o autor</a></li>
+                                <li><a class="dropdown-item" href="contacts.html">Faça Contato</a></li>
                                 <li><hr class="dropdown-divider"></li>
-                                <li><a class="dropdown-item" href="privacidade">Políticas de privacidade</a></li>
+                                <li><a class="dropdown-item" href="policies.html">Políticas de privacidade</a></li>
                             </ul>
                         </li>
                     </ul>
@@ -264,27 +173,8 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
-    <script>
-        // Habilita tooltips do Bootstrap
-        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
-        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
-            return new bootstrap.Tooltip(tooltipTriggerEl)
-        })
+    <script src="js/scripts.js"></script>
 
-        const header = document.querySelector("#wrap > header");
-        const brand = document.querySelector(".navbar-brand");
-
-        const observer = new IntersectionObserver(
-            ([entry]) => {
-                brand.classList.toggle("show", !entry.isIntersecting);
-            },
-            {
-                threshold: 0
-            }
-        );
-
-        observer.observe(header);
-    </script>
 </body>
 
 </html>
