@@ -90,3 +90,11 @@ main>.container>.row>aside {
     display: flex;
     flex-direction: column;
 }
+
+#contactForm {
+    max-width: 550px;
+}
+
+h3, p {
+    color: black
+}
